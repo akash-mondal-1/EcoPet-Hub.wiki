@@ -33,5 +33,5 @@ Welcome to EcoPet-Hub, your one-stop-shop for eco-friendly pet products.
 ## Stay Connected
 -----------------
 
-* Follow us on social media: [Twitter](https://twitter.com/EcoPetHub) | [Facebook](https://facebook.com/EcoPetHub)
+* Follow us on social media: [Instagram ](https://www.instagram.com/akash_mondal_1m/profilecard/?igsh=MW5qYmRtdTNiZ2o4bQ==) 
 * Subscribe to our newsletter for exclusive promotions and updates
